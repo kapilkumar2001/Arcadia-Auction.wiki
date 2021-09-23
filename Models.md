@@ -1,5 +1,3 @@
-# Models
-
 ## Team Model
 team which have registered for the tournament. team have following attributes - 
 - String teamName
